@@ -1,0 +1,4 @@
+.agent/
+.server.log
+.server.err
+package-lock.json
